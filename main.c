@@ -1,12 +1,15 @@
 #include <stdio.h>
 
 int main(void) {
-    // Print the greeting below.
-    int w, h;
-    scanf("%d", &w);
-    scanf("%d", &h);
-    // Print w * h
-    int q = w * h;
-    printf("%d", q);
+    int nums[5];
+    for (int i = 0; i < 5; i++) scanf("%d", &nums[i]);
+    // Find and print the maximum.
+    int best = nums[0];
+    for (int i = 0; i <= 5; i++)
+    {
+        if(nums[i] > best)
+            best = nums[i];
+    }
+    printf("%d\n", best);
     return 0;
 }
