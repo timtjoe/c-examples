@@ -1,15 +1,15 @@
 #include <stdio.h>
+#include <string.h>
 
 int main(void) {
-    int nums[5];
-    for (int i = 0; i < 5; i++) scanf("%d", &nums[i]);
-    // Find and print the maximum.
-    int best = nums[0];
-    for (int i = 0; i <= 5; i++)
-    {
-        if(nums[i] > best)
-            best = nums[i];
+    int score = 60;
+    if(score >= 90) {
+        printf("A\n");
     }
-    printf("%d\n", best);
-    return 0;
+    else if (score >= 80)
+    {
+        printf("B\n");
+    } else {
+        printf("F\n");
+    }
 }
