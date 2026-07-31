@@ -1,15 +1,18 @@
 #include <stdio.h>
-#include <string.h>
 
-int main(void) {
-    int score = 60;
-    if(score >= 90) {
-        printf("A\n");
+int main(void){
+    int n;
+    scanf("%d", &n);
+
+    if(n % 15 == 0) {
+        printf("FizzBuzz\n");
+    } else if(n % 3 == 0) {
+        printf("Fizz\n");
+    } else if(n % 5 == 0 ){
+        printf("Buzz\n");
     }
-    else if (score >= 80)
+    else
     {
-        printf("B\n");
-    } else {
-        printf("F\n");
+        printf("%d\n", n);
     }
 }
