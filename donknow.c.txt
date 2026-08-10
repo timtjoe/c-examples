@@ -1,0 +1,3 @@
+List of thing i don't know how to do in C programming language
+
+[8/7/2026] - How to create function that print greeting.
