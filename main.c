@@ -1,19 +1,25 @@
 #include <stdio.h>
-
-typedef struct {
-  int x, y;
-} Point;
+#include <stdlib.h>
 
 int main(void) {
-  int x1, y1, x2, y2;
-  scanf("%d %d %d %d", &x1, &y1, &x2, &y2);
+  int n;
+  scanf("%d\n", &n);
 
-  Point p1 = {x1, y1}; // use y1 here
-  Point p2 = {x2, y2}; // use y2 here
+  int *nums = malloc(n * sizeof(int));
+  if (nums == NULL) {
+    return 1;
+  }
 
-  int dx = p2.x - p1.x;
-  int dy = p2.y - p1.y;
+  for (int i = 0; i < n; i++) {
+    scanf("%d", &nums[i]);
+  }
 
-  printf("%d\n", dx * dx + dy * dy);
+  int sum = 0;
+  for (int i = 0; i < n; i++) {
+    sum += nums[i];
+  }
+
+  printf("%d\n", sum);
+  free(nums);
   return 0;
 }
